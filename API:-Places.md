@@ -1,5 +1,6 @@
 The Google Places API allows you to query for place information on a variety of categories, such as: establishments, prominent points of interest, geographic locations, and more. You can search for places either by proximity or a text string. A Place Search returns a list of places along with summary information about each place; 
-     
+
+### Example
 In this case we are looking for city called Batilly.
     
     TextSearchRequest request = new TextSearchRequest()
