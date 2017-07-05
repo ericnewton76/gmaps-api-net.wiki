@@ -19,7 +19,7 @@ request.Sensor = false;
 var response = new GeocodingService().GetResponse(request);
 ```
 
-The 'GeocodingService' class submits the request to the API web service, and returns 
+The `GeocodingService` class submits the request to the API web service, and returns 
 the response strongly typed as a `GeocodeResponse` object which may contain zero, one or more results. 
 Assuming we received at least one result (you should check this normally), let's get some of its properties:
 
