@@ -24,6 +24,8 @@ Display the results:
 Console.WriteLine(response.Rows.First().Elements.First().distance.Text);
 Console.WriteLine(response.Rows.First().Elements.First().duration.Text);
 ```
+It doesn't work anymore, it returns null.
+
 Output:  
 `1,677 km`  
 `16 hours 19 mins`
